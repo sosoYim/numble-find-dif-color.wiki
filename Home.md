@@ -23,3 +23,12 @@ Welcome to the numble-find-dif-color wiki!
 
 ### 공부해야할 개념
 - target VS currentTarget
+
+### 현 상태
+- 난이도별 색상 차이 조절 제외 기본 기능 구현
+
+### 다음 할 일
+- fix: 타이밍에 따라 헤더에 남은 시간이 0으로 업데이트 되지 않는 경우 고치기
+- fix: stage가 변하지 않으면 Board 자식 요소들이 변하지 않는 고치기
+- feat: Header 컴퍼넌트 분리
+- 관심사별 분리
