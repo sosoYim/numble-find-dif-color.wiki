@@ -37,6 +37,8 @@ Welcome to the numble-find-dif-color wiki!
 - fix: stage가 변하지 않으면 Board 자식 요소들이 변하지 않는 고치기
 - refactor: 정답 판별시 dataset을 사용하지 않도록 변경 : target과 targetCurrent.children 으로 비교
 - feat: Header 컴퍼넌트 분리
+- feat: stage에 따라 Piece 컴퍼넌트 크기 변경
+- 난이도별 색상 차이 조절
 
 ### 고민
 - score에 의존하여 보드 재랜더링 중이다. score가 변하지 않은채 게임이 끝난 상태에서
@@ -44,14 +46,13 @@ Welcome to the numble-find-dif-color wiki!
   - Board 컴퍼넌트를 강제 재랜더링 시키느냐
 
 ### 공부해야할 개념
-- target VS currentTarget
 - dispatch 작동 흐름 (async await)
+- margin 병합과 flex / margin 해석 차이에 따른 파이어폭스 크로스브라우징 이슈 / grid
+- useMemo 의 메모리 절감 효과 (Q. Board 컴퍼넌트에 useMemo를 씌우는 것이 좋은 선택인가)
 
 ### 현 상태
-- 난이도별 색상 차이 조절, Piece 컴퍼넌트 크기 변경 제외 기본 기능 구현
+- 기본 기능 구현
 
 ### 다음 할 일
-- feat: stage에 따라 Piece 컴퍼넌트 크기 변경
-- 난이도별 색상 차이 조절
 - fix: 타이밍에 따라 헤더에 남은 시간이 0으로 업데이트 되지 않는 경우 고치기
 - 관심사별 분리
