@@ -48,8 +48,10 @@ Welcome to the numble-find-dif-color wiki!
 - dispatch 작동 흐름 (async await)
 
 ### 현 상태
-- 난이도별 색상 차이 조절 제외 기본 기능 구현
+- 난이도별 색상 차이 조절, Piece 컴퍼넌트 크기 변경 제외 기본 기능 구현
 
 ### 다음 할 일
+- feat: stage에 따라 Piece 컴퍼넌트 크기 변경
+- 난이도별 색상 차이 조절
 - fix: 타이밍에 따라 헤더에 남은 시간이 0으로 업데이트 되지 않는 경우 고치기
 - 관심사별 분리
